@@ -62,6 +62,7 @@
             <li>Programming</li>
         </ul>
     </div>
+    <p> The projject URL: <a href="https://roadmap.sh/projects/single-page-cv"></p>
     <footer>
         <p>&copy; 2024 Arfa Imran. All rights reserved.</p>
     
